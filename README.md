@@ -1,4 +1,4 @@
-# 🧠 Enterprise Knowledge Copilot
+#  Enterprise Knowledge Copilot
 
 > **RAG + Agentic Workflow** — Production-ready AI assistant for internal enterprise Q&A
 
@@ -13,12 +13,12 @@
 
 The Enterprise Knowledge Copilot answers internal employee queries by:
 
-- 📄 **Retrieving** relevant documents from vector-indexed enterprise knowledge bases
-- 🎫 **Searching** historical IT support tickets for past resolutions
-- 📝 **Summarizing** retrieved context using LLM
-- 📚 **Citing** all sources with document ID, page, and relevance score
-- 🛡️ **Guardrails** — confidence scoring, hallucination detection, human escalation
-- 💬 **Conversational** memory across multi-turn sessions
+-  **Retrieving** relevant documents from vector-indexed enterprise knowledge bases
+-  **Searching** historical IT support tickets for past resolutions
+-  **Summarizing** retrieved context using LLM
+-  **Citing** all sources with document ID, page, and relevance score
+-  **Guardrails** — confidence scoring, hallucination detection, human escalation
+-  **Conversational** memory across multi-turn sessions
 
 ## Architecture
 
