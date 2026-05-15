@@ -1,0 +1,78 @@
+# ── Docker Compose for Enterprise Knowledge Copilot ─────────────
+version: "3.9"
+
+services:
+  # ── Ollama (Local LLM Service) ──────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: copilot-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    # Note: If you have a GPU, you can enable hardware acceleration here
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+    restart: unless-stopped
+
+  # ── FastAPI Backend ─────────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: copilot-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - PYTHONPATH=/app
+      - MOCK_LLM=false
+      - LLM_PROVIDER=ollama
+      - LLM_MODEL=llama3
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - CHROMA_DB_PATH=/app/data/chroma_db
+      - DOCUMENTS_PATH=/app/data/documents
+      - TICKETS_CSV_PATH=/app/data/tickets/it_tickets.csv
+      - CORS_ORIGINS=http://localhost:3000,http://localhost:5173
+      - API_SECRET_KEY=${API_SECRET_KEY:-change-me-to-a-secure-random-string-32chars}
+    volumes:
+      - chroma-data:/app/data/chroma_db
+      - ./data/documents:/app/data/documents
+      - ./data/tickets:/app/data/tickets
+    depends_on:
+      - ollama
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+  # ── React Frontend (Dev mode) ──────────────────────────────────
+  frontend:
+    image: node:20-alpine
+    container_name: copilot-frontend
+    working_dir: /app
+    ports:
+      - "3000:5173"
+    volumes:
+      - ./frontend:/app
+      - frontend-modules:/app/node_modules
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    environment:
+      - VITE_API_KEY=${API_SECRET_KEY:-change-me-to-a-secure-random-string-32chars}
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  chroma-data:
+  frontend-modules:
+  ollama-data:

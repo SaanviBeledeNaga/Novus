@@ -1,0 +1,27 @@
+# Kubernetes ConfigMap — Application Configuration
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: copilot-config
+data:
+  HOST: "0.0.0.0"
+  PORT: "8000"
+  PYTHONPATH: "/app"
+  MOCK_LLM: "false"
+  LLM_PROVIDER: "ollama"
+  LLM_MODEL: "llama3"
+  OLLAMA_BASE_URL: "http://ollama:11434"
+  LLM_TEMPERATURE: "0.2"
+  LLM_MAX_TOKENS: "1024"
+  EMBEDDING_MODEL: "all-MiniLM-L6-v2"
+  CHROMA_DB_PATH: "/app/data/chroma_db"
+  CHROMA_COLLECTION: "enterprise_docs"
+  TOP_K: "5"
+  USE_RERANKER: "false"
+  CHUNK_SIZE: "750"
+  CHUNK_OVERLAP: "100"
+  CONFIDENCE_THRESHOLD: "0.65"
+  ESCALATION_EMAIL: "support@company.com"
+  LOG_LEVEL: "INFO"
+  LOG_FORMAT: "json"
+  CORS_ORIGINS: "https://copilot.company.com"

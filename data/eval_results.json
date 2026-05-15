@@ -1,0 +1,69 @@
+{
+  "k": 5,
+  "num_queries": 10,
+  "avg_precision@5": 0.98,
+  "avg_recall@5": 4.9,
+  "mrr": 0.95,
+  "per_query": [
+    {
+      "query": "How do I restart a Kubernetes pod?",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "Docker build multi-stage production",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "FastAPI dependency injection example",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "Python logging best practices",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "Kafka consumer group lag fix",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "Kubernetes OOMKilled memory limit",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "Docker compose services",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "FastAPI background tasks",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    },
+    {
+      "query": "Python virtual environment setup",
+      "precision@5": 0.8,
+      "recall@5": 4.0,
+      "rr": 0.5
+    },
+    {
+      "query": "Kafka producer example Python",
+      "precision@5": 1.0,
+      "recall@5": 5.0,
+      "rr": 1.0
+    }
+  ]
+}

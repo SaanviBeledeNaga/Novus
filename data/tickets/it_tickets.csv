@@ -1,0 +1,73 @@
+ticket_id,title,description,category,priority,status,resolution,created_at,resolved_at,document_id
+IT-1001,VPN Connection Timeout,User unable to connect to VPN from home office. Error: 403 Forbidden.,Network,High,Resolved,Resolved by updating the user's Duo 2FA certificate and flushing local DNS cache.,2024-01-10,2024-01-11,KB-1001
+IT-1002,Slow Wi-Fi in Conference Room B,Multiple users reporting dropouts during Video Calls.,Network,Medium,Resolved,Upgraded firmware on AP-04 and adjusted signal strength to 5GHz priority.,2024-01-12,2024-01-12,KB-1002
+IT-1003,Cannot access internal Jira,Getting 'Site cannot be reached' on corporate network.,Network,High,Resolved,Fixed a routing table error on the secondary firewall node.,2024-01-13,2024-01-14,KB-1003
+IT-2001,Excel crashing on large files,User reports Excel freezes when opening files > 100MB.,Software,Medium,Resolved,Increased virtual memory allocation and disabled 'Hardware Graphics Acceleration' in Office settings.,2024-01-15,2024-01-16,KB-2001
+IT-2002,Slack notifications not appearing,User missed several messages because desktop notifications are silent.,Software,Low,Resolved,Reset Slack cache and verified Windows Focus Assist settings were disabled.,2024-01-17,2024-01-17,KB-2002
+IT-2003,License error in Adobe Creative Cloud,User sees 'Trial Expired' despite active subscription.,Software,Medium,Resolved,Signed out of all devices and cleared the OOBE folder in AppData.,2024-01-18,2024-01-19,KB-2003
+IT-3001,Monitor flickering on Dell Dock,Dual monitor setup flickers when charging laptop.,Hardware,Medium,Resolved,Replaced the Thunderbolt 3 cable with a high-bandwidth certified cable.,2024-01-20,2024-01-20,KB-3001
+IT-3002,Laptop overheating and fan noise,MacBook Pro fans running at max speed even with no apps open.,Hardware,Medium,Resolved,Performed SMC/NVRAM reset and cleaned dust from side vents using compressed air.,2024-01-21,2024-01-21,KB-3002
+IT-3003,Logitech Mouse scroll wheel stuck,Mechanical resistance when scrolling.,Hardware,Low,Resolved,Replaced hardware under warranty; physical debris found in sensor.,2024-01-22,2024-01-23,KB-3003
+IT-4001,Password reset for CEO,CEO locked out of AD account after travel.,Security,Urgent,Resolved,Verified identity via secure channel and performed manual unlock/reset in Active Directory.,2024-01-24,2024-01-24,KB-4001
+IT-4002,Suspicious email reported,User received 'Urgent Invoice' from unknown sender.,Security,Urgent,Resolved,Confirmed Phishing attempt. Purged email from all mailboxes and updated O365 Defender filters.,2024-01-25,2024-01-25,KB-4002
+IT-4003,Request for folder access: Finance-2024,Manager requesting read access for new hire.,Access,Medium,Resolved,Provisioned access via AD Group 'Finance_Read_Only' after approval workflow completion.,2024-01-26,2024-01-27,KB-4003
+IT-5000,Cloud Issue,User reports Cloud error.,Security,Medium,Resolved,Cleaned the Cloud cache.,2024-02-21,2024-02-11,KB-5000
+IT-5001,Password Issue,User reports Password failure.,Hardware,Medium,Resolved,Configured the Password credentials.,2024-02-04,2024-02-04,KB-5001
+IT-5002,Database Issue,User reports Database missing info.,Software,Medium,Resolved,Updated the Database credentials.,2024-02-11,2024-02-25,KB-5002
+IT-5003,VPN Issue,User reports VPN slowness.,Software,Medium,Resolved,Configured the VPN settings.,2024-02-09,2024-02-03,KB-5003
+IT-5004,Printing Issue,User reports Printing missing info.,Access,Medium,Resolved,Reset the Printing settings.,2024-02-17,2024-02-08,KB-5004
+IT-5005,Email Issue,User reports Email slowness.,Access,Medium,Resolved,Reset the Email settings.,2024-02-19,2024-02-25,KB-5005
+IT-5006,VPN Issue,User reports VPN slowness.,Security,Medium,Resolved,Replaced the VPN driver.,2024-02-11,2024-02-27,KB-5006
+IT-5007,VPN Issue,User reports VPN error.,Network,Medium,Resolved,Configured the VPN hardware.,2024-02-04,2024-02-05,KB-5007
+IT-5008,VPN Issue,User reports VPN slowness.,Security,Medium,Resolved,Fixed the VPN hardware.,2024-02-12,2024-02-23,KB-5008
+IT-5009,Hardware Issue,User reports Hardware error.,Network,Medium,Resolved,Updated the Hardware credentials.,2024-02-02,2024-02-19,KB-5009
+IT-5010,Printing Issue,User reports Printing missing info.,Access,Medium,Resolved,Replaced the Printing driver.,2024-02-12,2024-02-26,KB-5010
+IT-5011,Database Issue,User reports Database error.,Hardware,Medium,Resolved,Fixed the Database cache.,2024-02-28,2024-02-15,KB-5011
+IT-5012,Zoom Issue,User reports Zoom missing info.,Security,Medium,Resolved,Replaced the Zoom credentials.,2024-02-05,2024-02-28,KB-5012
+IT-5013,Hardware Issue,User reports Hardware error.,Infrastructure,Medium,Resolved,Reset the Hardware cache.,2024-02-25,2024-02-01,KB-5013
+IT-5014,Hardware Issue,User reports Hardware slowness.,Security,Medium,Resolved,Reset the Hardware driver.,2024-02-07,2024-02-01,KB-5014
+IT-5015,Email Issue,User reports Email slowness.,Access,Medium,Resolved,Reset the Email cache.,2024-02-09,2024-02-10,KB-5015
+IT-5016,Password Issue,User reports Password slowness.,Infrastructure,Medium,Resolved,Updated the Password cache.,2024-02-06,2024-02-08,KB-5016
+IT-5017,Hardware Issue,User reports Hardware slowness.,Hardware,Medium,Resolved,Fixed the Hardware hardware.,2024-02-07,2024-02-04,KB-5017
+IT-5018,Hardware Issue,User reports Hardware error.,Hardware,Medium,Resolved,Configured the Hardware cache.,2024-02-28,2024-02-15,KB-5018
+IT-5019,Cloud Issue,User reports Cloud slowness.,Software,Medium,Resolved,Cleaned the Cloud credentials.,2024-02-01,2024-02-19,KB-5019
+IT-5020,Email Issue,User reports Email slowness.,Security,Medium,Resolved,Reset the Email driver.,2024-02-17,2024-02-17,KB-5020
+IT-5021,Password Issue,User reports Password slowness.,Security,Medium,Resolved,Updated the Password cache.,2024-02-07,2024-02-08,KB-5021
+IT-5022,Email Issue,User reports Email missing info.,Software,Medium,Resolved,Updated the Email settings.,2024-02-26,2024-02-04,KB-5022
+IT-5023,Zoom Issue,User reports Zoom slowness.,Access,Medium,Resolved,Replaced the Zoom driver.,2024-02-02,2024-02-13,KB-5023
+IT-5024,Zoom Issue,User reports Zoom slowness.,Network,Medium,Resolved,Updated the Zoom hardware.,2024-02-15,2024-02-06,KB-5024
+IT-5025,Printing Issue,User reports Printing failure.,Security,Medium,Resolved,Replaced the Printing hardware.,2024-02-18,2024-02-15,KB-5025
+IT-5026,Password Issue,User reports Password slowness.,Security,Medium,Resolved,Updated the Password settings.,2024-02-06,2024-02-15,KB-5026
+IT-5027,Email Issue,User reports Email error.,Access,Medium,Resolved,Updated the Email credentials.,2024-02-09,2024-02-20,KB-5027
+IT-5028,Database Issue,User reports Database missing info.,Infrastructure,Medium,Resolved,Updated the Database hardware.,2024-02-03,2024-02-24,KB-5028
+IT-5029,Printing Issue,User reports Printing failure.,Infrastructure,Medium,Resolved,Updated the Printing settings.,2024-02-04,2024-02-01,KB-5029
+IT-5030,Password Issue,User reports Password slowness.,Access,Medium,Resolved,Updated the Password credentials.,2024-02-04,2024-02-22,KB-5030
+IT-5031,Database Issue,User reports Database slowness.,Software,Medium,Resolved,Replaced the Database hardware.,2024-02-25,2024-02-22,KB-5031
+IT-5032,Printing Issue,User reports Printing failure.,Security,Medium,Resolved,Cleaned the Printing credentials.,2024-02-04,2024-02-04,KB-5032
+IT-5033,Email Issue,User reports Email missing info.,Hardware,Medium,Resolved,Fixed the Email cache.,2024-02-13,2024-02-11,KB-5033
+IT-5034,Printing Issue,User reports Printing slowness.,Network,Medium,Resolved,Configured the Printing credentials.,2024-02-22,2024-02-27,KB-5034
+IT-5035,Printing Issue,User reports Printing slowness.,Software,Medium,Resolved,Replaced the Printing hardware.,2024-02-27,2024-02-26,KB-5035
+IT-5036,Cloud Issue,User reports Cloud error.,Hardware,Medium,Resolved,Provisioned the Cloud hardware.,2024-02-17,2024-02-25,KB-5036
+IT-5037,Cloud Issue,User reports Cloud missing info.,Access,Medium,Resolved,Provisioned the Cloud credentials.,2024-02-28,2024-02-02,KB-5037
+IT-5038,Zoom Issue,User reports Zoom missing info.,Software,Medium,Resolved,Cleaned the Zoom credentials.,2024-02-09,2024-02-02,KB-5038
+IT-5039,Printing Issue,User reports Printing failure.,Software,Medium,Resolved,Configured the Printing credentials.,2024-02-08,2024-02-14,KB-5039
+IT-5040,VPN Issue,User reports VPN slowness.,Hardware,Medium,Resolved,Provisioned the VPN cache.,2024-02-26,2024-02-10,KB-5040
+IT-5041,Zoom Issue,User reports Zoom missing info.,Hardware,Medium,Resolved,Cleaned the Zoom credentials.,2024-02-05,2024-02-24,KB-5041
+IT-5042,VPN Issue,User reports VPN failure.,Access,Medium,Resolved,Cleaned the VPN cache.,2024-02-01,2024-02-03,KB-5042
+IT-5043,Cloud Issue,User reports Cloud error.,Access,Medium,Resolved,Replaced the Cloud hardware.,2024-02-17,2024-02-22,KB-5043
+IT-5044,Cloud Issue,User reports Cloud error.,Infrastructure,Medium,Resolved,Fixed the Cloud settings.,2024-02-11,2024-02-26,KB-5044
+IT-5045,Printing Issue,User reports Printing slowness.,Hardware,Medium,Resolved,Replaced the Printing settings.,2024-02-19,2024-02-10,KB-5045
+IT-5046,Cloud Issue,User reports Cloud error.,Infrastructure,Medium,Resolved,Cleaned the Cloud driver.,2024-02-14,2024-02-25,KB-5046
+IT-5047,Printing Issue,User reports Printing missing info.,Security,Medium,Resolved,Cleaned the Printing driver.,2024-02-22,2024-02-17,KB-5047
+IT-5048,Email Issue,User reports Email error.,Infrastructure,Medium,Resolved,Reset the Email cache.,2024-02-26,2024-02-08,KB-5048
+IT-5049,Printing Issue,User reports Printing missing info.,Software,Medium,Resolved,Updated the Printing settings.,2024-02-14,2024-02-12,KB-5049
+IT-5050,Zoom Issue,User reports Zoom slowness.,Infrastructure,Medium,Resolved,Provisioned the Zoom credentials.,2024-02-07,2024-02-09,KB-5050
+IT-5051,Cloud Issue,User reports Cloud missing info.,Network,Medium,Resolved,Configured the Cloud cache.,2024-02-21,2024-02-28,KB-5051
+IT-5052,Printing Issue,User reports Printing error.,Access,Medium,Resolved,Fixed the Printing settings.,2024-02-18,2024-02-03,KB-5052
+IT-5053,Zoom Issue,User reports Zoom slowness.,Hardware,Medium,Resolved,Configured the Zoom driver.,2024-02-20,2024-02-17,KB-5053
+IT-5054,Email Issue,User reports Email missing info.,Access,Medium,Resolved,Reset the Email hardware.,2024-02-13,2024-02-25,KB-5054
+IT-5055,Database Issue,User reports Database slowness.,Infrastructure,Medium,Resolved,Cleaned the Database driver.,2024-02-03,2024-02-11,KB-5055
+IT-5056,Email Issue,User reports Email error.,Security,Medium,Resolved,Cleaned the Email hardware.,2024-02-11,2024-02-28,KB-5056
+IT-5057,Hardware Issue,User reports Hardware slowness.,Security,Medium,Resolved,Provisioned the Hardware hardware.,2024-02-17,2024-02-24,KB-5057
+IT-5058,Cloud Issue,User reports Cloud slowness.,Access,Medium,Resolved,Replaced the Cloud driver.,2024-02-17,2024-02-16,KB-5058
+IT-5059,VPN Issue,User reports VPN missing info.,Security,Medium,Resolved,Reset the VPN driver.,2024-02-09,2024-02-05,KB-5059
